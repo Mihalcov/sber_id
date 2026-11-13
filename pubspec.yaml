@@ -1,6 +1,6 @@
 name: sber_id_sdk
 description: "Flutter plugin for Sber ID sign-in on iOS and Android. Support the project: https://messenger.sbrf.ru/sl/XMNhVd5RNSjvfnHRu"
-version: 0.2.2
+version: 0.2.3
 homepage: https://github.com/Mihalcov/sber_id
 repository: https://github.com/Mihalcov/sber_id
 issue_tracker: https://github.com/Mihalcov/sber_id/issues
@@ -10,12 +10,13 @@ topics:
   - sber
 
 environment:
-  sdk: '>=3.0.0 <4.0.0'
-  flutter: ">=3.3.0"
+  sdk: '>=3.13.0 <4.0.0'
+  flutter: ">=3.47.0"
 
 dependencies:
   flutter:
     sdk: flutter
+  material_ui: ^1.1.0
   plugin_platform_interface: ^2.1.8
 
 dev_dependencies:

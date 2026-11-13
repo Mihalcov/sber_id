@@ -1,3 +1,8 @@
+## 0.2.3
+
+- Widgets use `package:material_ui/material_ui.dart`. Flutter 3.47 deprecated `package:flutter/material.dart`
+- Minimum Dart 3.13 and Flutter 3.47
+
 ## 0.2.2
 
 - Android: fragment-ktx 1.9.1, lifecycle-runtime-ktx 2.10.0
