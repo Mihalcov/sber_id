@@ -31,7 +31,7 @@ Flutter plugin for [Sber ID](https://developers.sber.ru/docs/ru/sberid/service/o
 
 ```yaml
 dependencies:
-  sber_id_sdk: ^0.2.1
+  sber_id_sdk: ^0.2.2
 ```
 
 From GitHub, when you need a specific revision. Put a commit in `ref`.

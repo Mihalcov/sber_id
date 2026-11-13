@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'sber_id_sdk'
-  s.version          = '0.2.1'
+  s.version          = '0.2.2'
   s.summary          = 'Sber ID authentication plugin for Flutter.'
   s.description      = <<-DESC
 Flutter plugin for Sber ID authentication on iOS and Android.

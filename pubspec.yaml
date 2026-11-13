@@ -1,6 +1,6 @@
 name: sber_id_sdk
 description: "Flutter plugin for Sber ID sign-in on iOS and Android. Support the project: https://messenger.sbrf.ru/sl/XMNhVd5RNSjvfnHRu"
-version: 0.2.1
+version: 0.2.2
 homepage: https://github.com/Mihalcov/sber_id
 repository: https://github.com/Mihalcov/sber_id
 issue_tracker: https://github.com/Mihalcov/sber_id/issues

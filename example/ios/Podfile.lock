@@ -1,16 +1,33 @@
 PODS:
+  - ClickstreamSDK (1.7.0)
   - Flutter (1.0.0)
+  - sber_id_sdk (0.2.2):
+    - Flutter
+    - SIDSDK (~> 4.0.2)
+  - SIDSDK (4.0.2):
+    - ClickstreamSDK (~> 1.7.0)
 
 DEPENDENCIES:
   - Flutter (from `Flutter`)
+  - sber_id_sdk (from `.symlinks/plugins/sber_id_sdk/ios`)
+
+SPEC REPOS:
+  trunk:
+    - ClickstreamSDK
+    - SIDSDK
 
 EXTERNAL SOURCES:
   Flutter:
     :path: Flutter
+  sber_id_sdk:
+    :path: ".symlinks/plugins/sber_id_sdk/ios"
 
 SPEC CHECKSUMS:
-  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  ClickstreamSDK: dcd03e93e8ba5b3905b006bdbebe1c48537d758d
+  Flutter: 71a624a5bc0c04062bf19101d501e466baf2fb47
+  sber_id_sdk: 472a93b9288e4846a149b32bf0ad22e78c106b70
+  SIDSDK: 588aa40762d62899323da879006a96b7f45ab883
 
-PODFILE CHECKSUM: d71a8f9d234bf288cee64b372c30c196c8075224
+PODFILE CHECKSUM: ce2a4dd764e1c7aeed6a7cdc5e61d092b6dc6d32
 
 COCOAPODS: 1.16.2

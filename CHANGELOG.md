@@ -1,3 +1,9 @@
+## 0.2.2
+
+- Android: fragment-ktx 1.9.1, lifecycle-runtime-ktx 2.10.0
+- Example: cupertino_icons 2.0.0, Android Gradle Plugin 9.3.1, Kotlin 2.4.20, Gradle 9.5.0
+- Example migrated to the Flutter 3.50 template: Dart 3.14 and `material_ui`
+
 ## 0.2.1
 
 - English `description` and `README.md` so pub.dev can score the package. Russian guide: `doc/README.ru.md`

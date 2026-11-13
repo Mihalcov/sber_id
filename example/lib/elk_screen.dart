@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:sber_id_sdk/sber_id_sdk.dart';
 
 /// Minimal ELK demo. Requires real [clientId], login, and [partnerProfileUrl] from Sber.

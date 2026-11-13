@@ -32,7 +32,7 @@
 
 ```yaml
 dependencies:
-  sber_id_sdk: ^0.2.1
+  sber_id_sdk: ^0.2.2
 ```
 
 С GitHub, если нужна конкретная ревизия. В `ref` укажите коммит.
