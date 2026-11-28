@@ -1,3 +1,8 @@
+## 0.2.4
+
+- Android: SIDSDK_CORE 1.9.0, SIDSDK_ELK 1.9.1
+- Dart: material_ui 1.11.1
+
 ## 0.2.3
 
 - Widgets use `package:material_ui/material_ui.dart`. Flutter 3.47 deprecated `package:flutter/material.dart`

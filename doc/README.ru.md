@@ -26,13 +26,13 @@
 | Платформа | Минимум | Нативный SDK |
 |-----------|---------|--------------|
 | iOS       | 15.0+   | SIDSDK ~> 4.0.2 |
-| Android   | API 26+ | SIDSDK_CORE 1.8.0, SIDSDK_ELK 1.8.0 |
+| Android   | API 26+ | SIDSDK_CORE 1.9.0, SIDSDK_ELK 1.9.1 |
 
 ## Установка
 
 ```yaml
 dependencies:
-  sber_id_sdk: ^0.2.3
+  sber_id_sdk: ^0.2.4
 ```
 
 С GitHub, если нужна конкретная ревизия. В `ref` укажите коммит.

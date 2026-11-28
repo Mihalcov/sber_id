@@ -34,8 +34,8 @@ android {
 }
 
 dependencies {
-    implementation("io.github.sid-sdk:SIDSDK_CORE:1.8.0")
-    implementation("io.github.sid-sdk:SIDSDK_ELK:1.8.0")
+    implementation("io.github.sid-sdk:SIDSDK_CORE:1.9.0")
+    implementation("io.github.sid-sdk:SIDSDK_ELK:1.9.1")
     implementation("org.jetbrains.kotlin:kotlin-stdlib")
     implementation("androidx.fragment:fragment-ktx:1.9.1")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.10.0")
