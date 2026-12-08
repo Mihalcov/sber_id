@@ -5,7 +5,7 @@
 
 Плагин [Сбер ID](https://developers.sber.ru/docs/ru/sberid/service/overview) для **iOS** и **Android**. Оборачивает нативные SDK:
 
-**Поддержать проект:** [сбор в СберБанк Онлайн](https://messenger.sbrf.ru/sl/XMNhVd5RNSjvfnHRu)
+**Поддержать проект:** [сбор в СберБанк Онлайн](https://messenger.sbrf.ru/sl/XMNhVd5RNSjvfnHRu) · Bitcoin `bc1qzjnnflva8nmys6px8j60xryhv3c79wdvcy73f3`
 
 - Android: [SIDSDK_CORE](https://developers.sber.ru/docs/ru/sberid/sdk/androidsdk/core/quick-start) и при необходимости ELK
 - iOS: [SIDSDK](https://developers.sber.ru/docs/ru/sberid/sdk/iossdk/connection) через SPM или CocoaPods
@@ -25,14 +25,14 @@
 
 | Платформа | Минимум | Нативный SDK |
 |-----------|---------|--------------|
-| iOS       | 15.0+   | SIDSDK ~> 4.0.2 |
+| iOS       | 15.0+   | SIDSDK 4.1.1 ([GitVerse](https://gitverse.ru/sid_neon/SIDSDK)) |
 | Android   | API 26+ | SIDSDK_CORE 1.9.0, SIDSDK_ELK 1.9.1 |
 
 ## Установка
 
 ```yaml
 dependencies:
-  sber_id_sdk: ^0.2.4
+  sber_id_sdk: ^0.2.5
 ```
 
 С GitHub, если нужна конкретная ревизия. В `ref` укажите коммит.
@@ -49,11 +49,13 @@ dependencies:
 
 Плагин собирается через **Swift Package Manager** (предпочтительно с Flutter 3.24+) и через **CocoaPods**.
 
+Официальный iOS SIDSDK публикуется на [GitVerse](https://gitverse.ru/sid_neon/SIDSDK). SPM подключает продукт `SIDSDKDynamic` (имя модуля по-прежнему `SIDSDK`). CocoaPods при `pod install` скачивает xcframework 4.1.1 с GitVerse: в trunk пока последняя версия 4.0.2.
+
 ```bash
 flutter config --enable-swift-package-manager
 ```
 
-Макет SPM: [`ios/sber_id_sdk/Package.swift`](../ios/sber_id_sdk/Package.swift) (зависимости `SIDSDK` и `FlutterFramework` подключаются при сборке).
+Макет SPM: [`ios/sber_id_sdk/Package.swift`](../ios/sber_id_sdk/Package.swift) (зависимости `SIDSDKDynamic` и `FlutterFramework` подключаются при сборке).
 
 1. **Deployment target** 15.0+ (`ios/Podfile` или Xcode).
 2. **URL scheme** в `Info.plist` должен совпадать с `redirectUri`:
@@ -305,6 +307,12 @@ if (r?.isCancelled == true) {
 Сбор на развитие плагина в СберБанк Онлайн:  
 https://messenger.sbrf.ru/sl/XMNhVd5RNSjvfnHRu
 
+Bitcoin (BTC):
+
+```
+bc1qzjnnflva8nmys6px8j60xryhv3c79wdvcy73f3
+```
+
 ## Поддержка
 
 - Вопросы по плагину: [GitHub](https://github.com/Mihalcov/sber_id/issues)
@@ -314,4 +322,4 @@ https://messenger.sbrf.ru/sl/XMNhVd5RNSjvfnHRu
 
 Код плагина: MIT (`LICENSE`).
 
-Нативные SDK Сбер ID (SIDSDK, SIDSDK_CORE, SIDSDK_ELK) — сторонние библиотеки со своими лицензиями: [sid-sdk](https://github.com/sid-sdk/SIDSDK) и Maven Central. Проверьте их до публикации приложения, которое зависит от этого плагина.
+Нативные SDK Сбер ID (SIDSDK, SIDSDK_CORE, SIDSDK_ELK) — сторонние библиотеки со своими лицензиями: [GitVerse SIDSDK](https://gitverse.ru/sid_neon/SIDSDK) и Maven Central. Проверьте их до публикации приложения, которое зависит от этого плагина.

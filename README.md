@@ -4,7 +4,7 @@ Russian guide: [doc/README.ru.md](doc/README.ru.md)
 
 Flutter plugin for [Sber ID](https://developers.sber.ru/docs/ru/sberid/service/overview) on **iOS** and **Android**. It wraps the native SDKs:
 
-**Support the project:** [SberBank Online collection](https://messenger.sbrf.ru/sl/XMNhVd5RNSjvfnHRu)
+**Support the project:** [SberBank Online collection](https://messenger.sbrf.ru/sl/XMNhVd5RNSjvfnHRu) · Bitcoin `bc1qzjnnflva8nmys6px8j60xryhv3c79wdvcy73f3`
 
 - Android: [SIDSDK_CORE](https://developers.sber.ru/docs/ru/sberid/sdk/androidsdk/core/quick-start) and, when needed, ELK
 - iOS: [SIDSDK](https://developers.sber.ru/docs/ru/sberid/sdk/iossdk/connection) via Swift Package Manager or CocoaPods
@@ -24,14 +24,14 @@ Flutter plugin for [Sber ID](https://developers.sber.ru/docs/ru/sberid/service/o
 
 | Platform | Minimum | Native SDK |
 |----------|---------|------------|
-| iOS      | 15.0+   | SIDSDK ~> 4.0.2 |
+| iOS      | 15.0+   | SIDSDK 4.1.1 ([GitVerse](https://gitverse.ru/sid_neon/SIDSDK)) |
 | Android  | API 26+ | SIDSDK_CORE 1.9.0, SIDSDK_ELK 1.9.1 |
 
 ## Install
 
 ```yaml
 dependencies:
-  sber_id_sdk: ^0.2.4
+  sber_id_sdk: ^0.2.5
 ```
 
 From GitHub, when you need a specific revision. Put a commit in `ref`.
@@ -48,11 +48,13 @@ dependencies:
 
 The plugin builds with **Swift Package Manager** (preferred on Flutter 3.24+) and with **CocoaPods**.
 
+Official iOS SIDSDK is distributed from [GitVerse](https://gitverse.ru/sid_neon/SIDSDK). SPM uses product `SIDSDKDynamic` (module name stays `SIDSDK`). CocoaPods downloads the same 4.1.1 xcframework during `pod install`, because CocoaPods trunk still stops at 4.0.2.
+
 ```bash
 flutter config --enable-swift-package-manager
 ```
 
-SPM manifest: [`ios/sber_id_sdk/Package.swift`](ios/sber_id_sdk/Package.swift). `SIDSDK` and `FlutterFramework` are linked at build time.
+SPM manifest: [`ios/sber_id_sdk/Package.swift`](ios/sber_id_sdk/Package.swift). `SIDSDKDynamic` and `FlutterFramework` are linked at build time.
 
 1. **Deployment target** 15.0+ (`ios/Podfile` or Xcode).
 2. The **URL scheme** in `Info.plist` must match `redirectUri`:
@@ -305,6 +307,12 @@ SberBank Online collection for this plugin:
 
 https://messenger.sbrf.ru/sl/XMNhVd5RNSjvfnHRu
 
+Bitcoin (BTC):
+
+```
+bc1qzjnnflva8nmys6px8j60xryhv3c79wdvcy73f3
+```
+
 ## Support
 
 - Plugin issues: [GitHub](https://github.com/Mihalcov/sber_id/issues)
@@ -314,4 +322,4 @@ https://messenger.sbrf.ru/sl/XMNhVd5RNSjvfnHRu
 
 Plugin code: MIT (`LICENSE`).
 
-The Sber ID native SDKs (SIDSDK, SIDSDK_CORE, SIDSDK_ELK) are third-party libraries with their own licenses: [sid-sdk](https://github.com/sid-sdk/SIDSDK) and Maven Central. Check them before you ship an app that depends on this plugin.
+The Sber ID native SDKs (SIDSDK, SIDSDK_CORE, SIDSDK_ELK) are third-party libraries with their own licenses: [GitVerse SIDSDK](https://gitverse.ru/sid_neon/SIDSDK) and Maven Central. Check them before you ship an app that depends on this plugin.

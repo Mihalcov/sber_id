@@ -1,3 +1,4 @@
+import Foundation
 import SIDSDK
 
 final class SberIdWebViewDelegate: NSObject, SIDWebViewDelegateProtocol {

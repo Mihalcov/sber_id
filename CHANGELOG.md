@@ -1,3 +1,8 @@
+## 0.2.5
+
+- iOS: SIDSDK 4.1.1 from [GitVerse](https://gitverse.ru/sid_neon/SIDSDK) (SPM product `SIDSDKDynamic`)
+- CocoaPods: downloads the official SIDSDK 4.1.1 xcframework from GitVerse; trunk still ends at 4.0.2
+
 ## 0.2.4
 
 - Android: SIDSDK_CORE 1.9.0, SIDSDK_ELK 1.9.1

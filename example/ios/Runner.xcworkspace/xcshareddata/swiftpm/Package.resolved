@@ -1,0 +1,23 @@
+{
+  "pins" : [
+    {
+      "identity" : "ios-sdk-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://gitverse.ru/clickstream/iOS-SDK-Package.git",
+      "state" : {
+        "revision" : "fa0f09463d1c301d07810b6e51b538a73bdd29ff",
+        "version" : "1.7.0"
+      }
+    },
+    {
+      "identity" : "sidsdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://gitverse.ru/sid_neon/SIDSDK.git",
+      "state" : {
+        "revision" : "adb5cc4e0d9c7c4b65e486e6af213434091b09aa",
+        "version" : "4.1.1"
+      }
+    }
+  ],
+  "version" : 2
+}

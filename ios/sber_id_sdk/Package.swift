@@ -13,14 +13,16 @@ let package = Package(
     ],
     dependencies: [
         .package(name: "FlutterFramework", path: "../FlutterFramework"),
-        .package(url: "https://github.com/sid-sdk/SIDSDK", from: "4.0.2"),
+        // Official iOS SIDSDK distribution moved to GitVerse. Products are
+        // SIDSDKDynamic / SIDSDKStatic (xcframework module remains SIDSDK).
+        .package(url: "https://gitverse.ru/sid_neon/SIDSDK.git", from: "4.1.1"),
     ],
     targets: [
         .target(
             name: "sber_id_sdk",
             dependencies: [
                 .product(name: "FlutterFramework", package: "FlutterFramework"),
-                .product(name: "SIDSDK", package: "SIDSDK"),
+                .product(name: "SIDSDKDynamic", package: "SIDSDK"),
             ],
             resources: [
                 .process("PrivacyInfo.xcprivacy"),
