@@ -8,7 +8,7 @@
 - `minSdk` 26, `launchMode=singleTop`, intent-filter `sberidexample://auth`
 - `<queries>` на `ru.sberbankmobile`, `ru.sberbank_sbbol` и схемы Сбера
 - iOS 15+, URL scheme `sberidexample`, `LSApplicationQueriesSchemes`
-- iOS: `flutter config --enable-swift-package-manager` — SIDSDK 4.1.1 с [GitVerse](https://gitverse.ru/sid_neon/SIDSDK)
+- iOS: `flutter config --enable-swift-package-manager` — SIDSDK 4.1.2 с [GitVerse](https://gitverse.ru/sid_neon/SIDSDK)
 - `SceneDelegate` передаёт redirect в `SberIdPlugin.handleURL`
 - после `login()` пример читает `takePendingAuthResult()`, если SDK успел вернуть отмену раньше redirect
 

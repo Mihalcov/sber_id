@@ -1,10 +1,10 @@
 Pod::Spec.new do |s|
   s.name             = 'sber_id_sdk'
-  s.version          = '0.2.5'
+  s.version          = '0.2.6'
   s.summary          = 'Sber ID authentication plugin for Flutter.'
   s.description      = <<-DESC
 Flutter plugin for Sber ID authentication on iOS and Android.
-iOS: SIDSDK 4.1.1 from GitVerse (SPM product SIDSDKDynamic). Android: SIDSDK_CORE 1.9.0 and SIDSDK_ELK 1.9.1.
+iOS: SIDSDK 4.1.2 from GitVerse (SPM product SIDSDKDynamic). Android: SIDSDK_CORE 1.10.0 and SIDSDK_ELK 1.10.0.
                        DESC
   s.homepage         = 'https://github.com/Mihalcov/sber_id'
   s.license          = { :file => '../LICENSE' }
@@ -19,10 +19,10 @@ iOS: SIDSDK 4.1.1 from GitVerse (SPM product SIDSDKDynamic). Android: SIDSDK_COR
   s.prepare_command = <<-CMD
     set -euo pipefail
     mkdir -p Frameworks
-    curl -fsSL -o /tmp/SIDSDKDynamic-4.1.1.zip \
-      "https://gitverse.ru/api/packages/sid_neon/generic/sidsdk_dynamic/4.1.1/SIDSDKDynamic.zip"
+    curl -fsSL -o /tmp/SIDSDKDynamic-4.1.2.zip \
+      "https://gitverse.ru/api/packages/sid_neon/generic/sidsdk_dynamic/4.1.2/SIDSDKDynamic.zip"
     rm -rf Frameworks/SIDSDK.xcframework
-    unzip -qo /tmp/SIDSDKDynamic-4.1.1.zip -d Frameworks
+    unzip -qo /tmp/SIDSDKDynamic-4.1.2.zip -d Frameworks
   CMD
   s.vendored_frameworks = 'Frameworks/SIDSDK.xcframework'
   s.preserve_paths = 'Frameworks/**'

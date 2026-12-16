@@ -25,14 +25,14 @@
 
 | Платформа | Минимум | Нативный SDK |
 |-----------|---------|--------------|
-| iOS       | 15.0+   | SIDSDK 4.1.1 ([GitVerse](https://gitverse.ru/sid_neon/SIDSDK)) |
-| Android   | API 26+ | SIDSDK_CORE 1.9.0, SIDSDK_ELK 1.9.1 |
+| iOS       | 15.0+   | SIDSDK 4.1.2 ([GitVerse](https://gitverse.ru/sid_neon/SIDSDK)) |
+| Android   | API 26+ | SIDSDK_CORE 1.10.0, SIDSDK_ELK 1.10.0 |
 
 ## Установка
 
 ```yaml
 dependencies:
-  sber_id_sdk: ^0.2.5
+  sber_id_sdk: ^0.2.6
 ```
 
 С GitHub, если нужна конкретная ревизия. В `ref` укажите коммит.
@@ -49,7 +49,7 @@ dependencies:
 
 Плагин собирается через **Swift Package Manager** (предпочтительно с Flutter 3.24+) и через **CocoaPods**.
 
-Официальный iOS SIDSDK публикуется на [GitVerse](https://gitverse.ru/sid_neon/SIDSDK). SPM подключает продукт `SIDSDKDynamic` (имя модуля по-прежнему `SIDSDK`). CocoaPods при `pod install` скачивает xcframework 4.1.1 с GitVerse: в trunk пока последняя версия 4.0.2.
+Официальный iOS SIDSDK публикуется на [GitVerse](https://gitverse.ru/sid_neon/SIDSDK). SPM подключает продукт `SIDSDKDynamic` (имя модуля по-прежнему `SIDSDK`). CocoaPods при `pod install` скачивает xcframework 4.1.2 с GitVerse: в trunk пока последняя версия 4.0.2.
 
 ```bash
 flutter config --enable-swift-package-manager

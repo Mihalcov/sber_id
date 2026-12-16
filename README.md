@@ -24,14 +24,14 @@ Flutter plugin for [Sber ID](https://developers.sber.ru/docs/ru/sberid/service/o
 
 | Platform | Minimum | Native SDK |
 |----------|---------|------------|
-| iOS      | 15.0+   | SIDSDK 4.1.1 ([GitVerse](https://gitverse.ru/sid_neon/SIDSDK)) |
-| Android  | API 26+ | SIDSDK_CORE 1.9.0, SIDSDK_ELK 1.9.1 |
+| iOS      | 15.0+   | SIDSDK 4.1.2 ([GitVerse](https://gitverse.ru/sid_neon/SIDSDK)) |
+| Android  | API 26+ | SIDSDK_CORE 1.10.0, SIDSDK_ELK 1.10.0 |
 
 ## Install
 
 ```yaml
 dependencies:
-  sber_id_sdk: ^0.2.5
+  sber_id_sdk: ^0.2.6
 ```
 
 From GitHub, when you need a specific revision. Put a commit in `ref`.
@@ -48,7 +48,7 @@ dependencies:
 
 The plugin builds with **Swift Package Manager** (preferred on Flutter 3.24+) and with **CocoaPods**.
 
-Official iOS SIDSDK is distributed from [GitVerse](https://gitverse.ru/sid_neon/SIDSDK). SPM uses product `SIDSDKDynamic` (module name stays `SIDSDK`). CocoaPods downloads the same 4.1.1 xcframework during `pod install`, because CocoaPods trunk still stops at 4.0.2.
+Official iOS SIDSDK is distributed from [GitVerse](https://gitverse.ru/sid_neon/SIDSDK). SPM uses product `SIDSDKDynamic` (module name stays `SIDSDK`). CocoaPods downloads the same 4.1.2 xcframework during `pod install`, because CocoaPods trunk still stops at 4.0.2.
 
 ```bash
 flutter config --enable-swift-package-manager

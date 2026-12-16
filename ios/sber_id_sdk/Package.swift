@@ -15,7 +15,7 @@ let package = Package(
         .package(name: "FlutterFramework", path: "../FlutterFramework"),
         // Official iOS SIDSDK distribution moved to GitVerse. Products are
         // SIDSDKDynamic / SIDSDKStatic (xcframework module remains SIDSDK).
-        .package(url: "https://gitverse.ru/sid_neon/SIDSDK.git", from: "4.1.1"),
+        .package(url: "https://gitverse.ru/sid_neon/SIDSDK.git", from: "4.1.2"),
     ],
     targets: [
         .target(

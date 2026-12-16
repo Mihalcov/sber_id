@@ -14,8 +14,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://gitverse.ru/sid_neon/SIDSDK.git",
       "state" : {
-        "revision" : "adb5cc4e0d9c7c4b65e486e6af213434091b09aa",
-        "version" : "4.1.1"
+        "revision" : "ca800c0903db6a2c49a4ff47759b4d6d2bf12253",
+        "version" : "4.1.2"
       }
     }
   ],

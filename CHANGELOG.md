@@ -1,3 +1,9 @@
+## 0.2.6
+
+- Android: SIDSDK_CORE 1.10.0, SIDSDK_ELK 1.10.0
+- iOS: SIDSDK 4.1.2 from GitVerse
+- Dart: material_ui 1.14.0
+
 ## 0.2.5
 
 - iOS: SIDSDK 4.1.1 from [GitVerse](https://gitverse.ru/sid_neon/SIDSDK) (SPM product `SIDSDKDynamic`)
